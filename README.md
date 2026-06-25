@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/29299655/README.md)
+[README.md](https://github.com/user-attachments/files/29340060/README.md)
 # Josh Kenitzer
 
 Staff Learning Designer · Pedagogy Lead · AI Education Researcher
@@ -13,7 +13,7 @@ I'm now building **Lore**, a suite of AI-powered tools for prompt engineering, w
 
 | Tool | What it does | Status |
 |------|-------------|--------|
-| [**Cassandra**](https://github.com/joshkenitzer-ops/cassandra) | Prompt red-teaming: finds the ways your prompt will fail before your users do | v0.1 · 154 tests |
+| [**Cassandra**](https://github.com/joshkenitzer-ops/cassandra) | Prompt red-teaming: finds the ways your prompt will fail before your users do | v0.1 · 154 tests · [Live Demo](https://cassandra-app-theta.vercel.app) |
 | [**Janus**](https://github.com/joshkenitzer-ops/janus) | Session context management: structured handoffs for long-running AI workflows | In development |
 | [**Hermes**](https://github.com/joshkenitzer-ops/hermes) | Tailored document pipeline: role-specific resumes, cover letters, application packages | In development |
 | **Cicero** | Persuasive writing assessment across 7 dimensions | Planned |
@@ -27,5 +27,3 @@ I'm now building **Lore**, a suite of AI-powered tools for prompt engineering, w
 - **Research** · Co-author, [arXiv:2506.00202](https://arxiv.org/abs/2506.00202): what software developers need to succeed in AI-enabled environments
 
 ---
-
-
