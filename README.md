@@ -5,11 +5,11 @@ Staff Learning Designer · Pedagogy Lead · AI Education Researcher
 
 I spent 19 years at Google building learning systems, from data center floors to engineering education infrastructure. My work has always been the same question: how do you build systems that adapt to what a learner actually needs, rather than what a curriculum assumes they need?
 
-I'm now building **Lore**, a suite of AI-powered tools for prompt engineering, workflow continuity, and verified document pipelines.
+I'm now building **Lorae**, a suite of AI-powered tools for prompt engineering, workflow continuity, and verified document pipelines.
 
 ---
 
-## Lore Tools
+## Lorae Tools
 
 | Tool | What it does | Status |
 |------|-------------|--------|
