@@ -4,7 +4,7 @@ Staff Learning Designer · Pedagogy Lead · AI Education Researcher
 
 I spent 19 years at Google building learning systems, from data center floors to engineering education infrastructure. My work has always been the same question: how do you build systems that adapt to what a learner needs, rather than what a curriculum assumes they need?
 
-I'm now building **Lorae** (formerly Lore), a suite of AI-powered tools for prompt engineering, workflow continuity, and verified document pipelines.
+I'm now building **Lorae** (formerly Lore), a suite of AI tools built to solve real problems for real people, not to show off what AI can do.
 
 ---
 
@@ -12,12 +12,12 @@ I'm now building **Lorae** (formerly Lore), a suite of AI-powered tools for prom
 
 | Tool | What it does | Status |
 |------|-------------|--------|
-| [**Iris**](https://github.com/joshkenitzer-ops/iris) | Resume and cover letter tailoring, backed by a harness that checks its own work | **Live, private beta** · 681 tests |
-| [**Vulcan**](https://github.com/joshkenitzer-ops) | Prompt engineering tool built on the FORGE methodology, specs written in EARS notation | In development |
-| [**Cassandra**](https://github.com/joshkenitzer-ops/cassandra) | Prompt red-teaming: finds the ways your prompt will fail before your users do | v0.1 · 154 tests · [Live Demo](https://cassandra-app-theta.vercel.app) |
-| [**Thoth**](https://github.com/joshkenitzer-ops) | Feedback intelligence layer | In development |
-| [**Janus**](https://github.com/joshkenitzer-ops/janus) | Session context management: structured handoffs for long-running AI workflows | In development |
-| [**Ma'at**](https://github.com/joshkenitzer-ops) | Automated machine code review | In development |
+| [**Iris**](https://github.com/joshkenitzer-ops/iris) | Resume and cover letter tailoring, backed by a harness that checks its own work | **Live, private beta** · 683 tests |
+| [**Vulcan**](https://github.com/joshkenitzer-ops) | Teaches spec-driven design so anyone can describe an idea an AI can build correctly, using the FORGE methodology | In development |
+| [**Cassandra**](https://github.com/joshkenitzer-ops/cassandra) | Red-teams a prompt or a spec, finds where it will break before your users do | v0.1 · 154 tests · [Live Demo](https://cassandra-app-theta.vercel.app) |
+| [**Thoth**](https://github.com/joshkenitzer-ops) | Reads back through a project's session history and suggests concrete prompt improvements for next time | In development |
+| [**Janus**](https://github.com/joshkenitzer-ops/janus) | Structured handoffs so a new AI session starts where the last one left off, not from a blank page | In development |
+| [**Ma'at**](https://github.com/joshkenitzer-ops) | Builds automated evaluators so human review can scale past what one person can check by hand | In development |
 | **Chiron** | Upskilling and tutoring agent | Planned |
 
 Iris was formerly Hermes; Thoth was formerly Cicero. Both renamed as the tools matured past their working names.
